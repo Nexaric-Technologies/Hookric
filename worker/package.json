@@ -9,7 +9,7 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "agents": "^0.16.2",
+    "agents": "^0.17.3",
     "ua-parser-js": "^1.0.41"
   },
   "devDependencies": {
